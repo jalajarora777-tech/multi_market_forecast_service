@@ -1,0 +1,38 @@
+{
+  "raw_file": "vehicle_price and sales_dataset.csv",
+  "rows_before": 2034,
+  "exact_duplicates_removed": 18,
+  "rows_after": 2016,
+  "date_min": "2019-01-01 00:00:00",
+  "date_max": "2025-12-01 00:00:00",
+  "unparseable_dates": 0,
+  "numeric_parse_failures": {
+    "engine_cc": 0,
+    "average_price": 13,
+    "units_sold": 0,
+    "demand_index": 0,
+    "inventory_units": 0,
+    "discount_pct": 0,
+    "inflation_rate_pct": 0,
+    "interest_rate_pct": 0
+  },
+  "quality_checks": {
+    "non_positive_prices": 0,
+    "negative_units_sold": 0,
+    "negative_inventory": 0,
+    "discount_out_of_0_100": 0,
+    "key_collision_rows": 53,
+    "missing_after_clean": {
+      "date": 0,
+      "fuel_type": 12,
+      "engine_cc": 0,
+      "average_price": 37,
+      "units_sold": 18,
+      "demand_index": 0,
+      "inventory_units": 16,
+      "discount_pct": 20,
+      "inflation_rate_pct": 0,
+      "interest_rate_pct": 0
+    }
+  }
+}
