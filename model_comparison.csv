@@ -1,0 +1,7 @@
+target,model,CV_MAE,Test_MAE,Test_RMSE,Test_sMAPE_%,Test_WAPE_%
+price_usd (FX-norm),Baseline (Roll3),662.35,4500.65,25333.35,7.65,17.93
+price_usd (FX-norm),RandomForest,1614.4,2972.72,21718.71,6.8,11.84
+price_usd (FX-norm),HistGBR,1688.95,3329.21,21552.69,10.17,13.26
+units_sold,Baseline (Roll3),1321.68,1306.14,2983.2,12.69,13.09
+units_sold,RandomForest,1075.29,971.65,2468.26,10.4,9.73
+units_sold,HistGBR,1109.0,1105.69,2651.93,10.85,11.08

@@ -1,0 +1,17 @@
+target,country,vehicle_type,MAE,WAPE_%
+price_usd (FX-norm),Germany,Bike,402.89,9.39
+price_usd (FX-norm),Germany,Car,18580.28,27.88
+price_usd (FX-norm),India,Bike,274.66,12.66
+price_usd (FX-norm),India,Car,900.57,3.82
+price_usd (FX-norm),United Kingdom,Bike,1642.48,30.22
+price_usd (FX-norm),United Kingdom,Car,1836.54,3.98
+price_usd (FX-norm),United States,Bike,501.31,11.1
+price_usd (FX-norm),United States,Car,3626.61,7.04
+units_sold,Germany,Bike,2360.85,22.53
+units_sold,Germany,Car,293.24,8.59
+units_sold,India,Bike,1890.43,8.19
+units_sold,India,Car,802.25,9.21
+units_sold,United Kingdom,Bike,401.47,5.2
+units_sold,United Kingdom,Car,435.36,14.31
+units_sold,United States,Bike,1867.33,10.78
+units_sold,United States,Car,738.61,12.05
