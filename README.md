@@ -55,9 +55,7 @@ incentives pull forward future demand.
 regime shifts before executive reviews.
 5. Role-Based Evidence Views: Pairing finance-native currency views with supply-chain unit bands will
 speed cross-functional sign-off.
-Governance Note: Current build uses synthetic sample data and placeholder FX rates for demonstration; verify
-production feeds before external reporting.
-Automotive Intelligence Platform — README Page 2 of 2
+
 
 
 
